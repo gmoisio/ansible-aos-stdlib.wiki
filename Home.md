@@ -1,4 +1,4 @@
-# ansible-aos-stdlib wiki
+# ansible-aos-stdlib
 
 Ansible galaxy modules for Alcatel-Lucent Enterprise OmniSwitch devices:
 
